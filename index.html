@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kosmo Автосервіс, Дніпро: кондиціонер, пічка, охолодження. Запис у Telegram</title>
+<meta name="description" content="Діагностика та заправка автокондиціонера, промивання пічки й системи охолодження, антибактеріальна обробка салону. Дніпро, вул. Космічна, 45А. Запис через Telegram-бота.">
+<meta name="theme-color" content="#00121f">
+<meta property="og:title" content="Kosmo Автосервіс. Запис у Telegram">
+<meta property="og:description" content="Кондиціонер, пічка, охолодження. Дніпро, вул. Космічна, 45А. Вт–Сб, 9:00–18:00.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="apple-touch-icon" href="assets/img/icon.png">
+<link rel="preload" as="image" href="assets/img/logo.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/sofia-800i-cyr.woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Kosmo Автосервіс","telephone":"+380777754545","email":"kosmoautoservice45@gmail.com","address":{"@type":"PostalAddress","streetAddress":"вул. Космічна, 45А","addressLocality":"Дніпро","postalCode":"49000","addressCountry":"UA"},"geo":{"@type":"GeoCoordinates","latitude":48.4094729,"longitude":35.0382774},"hasMap":"https://maps.app.goo.gl/ajCgcJTUqqXroNC29","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"18:00"},"sameAs":["https://instagram.com/kosmoservice.dp","https://tiktok.com/@kosmoautoservice","https://t.me/KosmoAvtoservisBot"]}
+</script>
+</head>
+<body>
+
+<!-- Loading screen: a sectional garage door with the logo painted on it. Opens by CSS even if the script fails. -->
+<div class="gate" id="gate" aria-hidden="true">
+  <div class="door">
+    <i></i><i></i><i></i><i></i><i></i><i></i>
+    <img class="door-logo" src="assets/img/logo.webp" width="1000" height="706" alt="">
+    <span class="door-hours">Вт–Сб 9:00–18:00</span>
+    <b class="door-handle"></b>
+  </div>
+</div>
+
+<a class="skip" href="#main">До вмісту</a>
+
+<header class="top">
+  <a class="brand" href="#hero" aria-label="Kosmo Автосервіс, на початок"><img src="assets/img/wordmark.webp" width="560" height="130" alt="Kosmo"></a>
+  <nav aria-label="Розділи">
+    <a href="#services">Послуги</a>
+    <a href="#how">Як записатися</a>
+    <a href="#works">Наші роботи</a>
+    <a href="#route">Як доїхати</a>
+  </nav>
+  <a class="top-phone" href="tel:+380777754545">077 775 45 45</a>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero" aria-label="Kosmo Автосервіс">
+  <div class="hero-photos" aria-hidden="true">
+    <img class="on" src="assets/img/beetle.webp" width="1100" height="825" alt="">
+    <img data-src="assets/img/bay.webp" width="1100" height="825" alt="">
+    <img data-src="assets/img/wynns.webp" width="1066" height="1219" alt="">
+    <img data-src="assets/img/dash.webp" width="1100" height="825" alt="">
+    <img data-src="assets/img/flaps.webp" width="1100" height="825" alt="">
+  </div>
+
+  <div class="hero-body">
+    <h1>Kosmo Автосервіс у Дніпрі. Ремонтуємо кондиціонери, пічки та охолодження авто</h1>
+    <div class="slides" id="slides">
+      <div class="slide on">
+        <p class="big"><span><b>Заправка</b></span><span><b>кондиціонера</b></span></p>
+        <p class="fact">від 700 грн, до 1 години</p>
+      </div>
+      <div class="slide">
+        <p class="big"><span><b>Промивання</b></span><span><b>пічки</b></span></p>
+        <p class="fact">від 2200 грн, до 4 годин</p>
+      </div>
+      <div class="slide">
+        <p class="big"><span><b>Обробка</b></span><span><b>салону</b></span></p>
+        <p class="fact">4000 грн, 5 годин</p>
+      </div>
+      <div class="slide">
+        <p class="big"><span><b>Заміна</b></span><span><b>радіатора</b></span></p>
+        <p class="fact">від 3000 грн, від 3 годин</p>
+      </div>
+      <div class="slide">
+        <p class="big"><span><b>Ремонт</b></span><span><b>заслінок</b></span></p>
+        <p class="fact">від 4000 грн, від 5 годин</p>
+      </div>
+    </div>
+    <div class="hero-cta">
+      <a class="btn" href="https://t.me/KosmoAvtoservisBot">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.300-1.700.8l-4.800-3.500-2.300 2.200c-.3.3-.5.5-1 .5l.3-4.900 8.900-8c.4-.3-.1-.5-.6-.2L6.500 13.200 1.800 11.700c-1-.3-1-1 .2-1.500L20.500 3c.9-.3 1.600.2 1.400 1.300z"/></svg>
+        Записатися в Telegram
+      </a>
+      <div class="qr"><img src="assets/img/qr.svg" width="92" height="92" alt="QR-код бота @KosmoAvtoservisBot"><span>Або наведіть камеру телефона</span></div>
+    </div>
+  </div>
+
+  <div class="count" id="count" role="group" aria-label="Послуги на першому екрані">
+    <button type="button" class="on" aria-pressed="true" aria-label="1: заправка кондиціонера">01</button>
+    <button type="button" aria-pressed="false" aria-label="2: промивання пічки">02</button>
+    <button type="button" aria-pressed="false" aria-label="3: обробка салону">03</button>
+    <button type="button" aria-pressed="false" aria-label="4: заміна радіатора">04</button>
+    <button type="button" aria-pressed="false" aria-label="5: ремонт заслінок">05</button>
+    <button type="button" class="pause" id="pause" aria-label="Зупинити зміну послуг"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="i-pause" d="M2 1h3v10H2zM7 1h3v10H7z"/><path class="i-play" d="M2 1l9 5-9 5z"/></svg></button>
+  </div>
+
+  <div class="trio">
+    <span class="trio-line" aria-hidden="true"><i id="progress"></i></span>
+    <a href="#how"><b>Запис за 5 кроків</b><span>Відео на 43 секунди: як працює бот</span><em>Дивитися</em></a>
+    <a href="https://maps.app.goo.gl/ajCgcJTUqqXroNC29?g_st=ipc" target="_blank" rel="noopener"><b>Вул. Космічна, 45А</b><span>Заїзд з проспекту Праці</span><em>Google Maps</em></a>
+    <a href="tel:+380777754545"><b>077 775 45 45</b><span>Вт–Сб, 9:00–18:00</span><em>Подзвонити</em></a>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <header class="center">
+    <p>Натисніть на послугу, щоб побачити, що входить</p>
+    <h2>Послуги та ціни</h2>
+  </header>
+  <div class="tiles" id="tiles">
+    <button type="button" class="tile" aria-expanded="true" aria-controls="p1"><img loading="lazy" src="assets/img/master.webp" width="1100" height="825" alt="Майстер під’єднує шланги до системи кондиціонування"><span><b>Кондиціонер</b><small>Діагностика та заправка</small><strong>від 700 грн</strong></span></button>
+    <div class="panel" id="p1">
+      <div><h3>Діагностика та заправка кондиціонера</h3><p class="fact">від 700 грн, до 1 години</p><a class="link" href="https://t.me/KosmoAvtoservisBot">Записатися</a></div>
+      <ul>
+        <li>Під’єднуємо стенд до портів заправки</li>
+        <li>Оглядаємо систему й перевіряємо тиск</li>
+        <li>Проводимо комп’ютерну діагностику</li>
+        <li>Перевіряємо герметичність</li>
+        <li>Вакуумуємо та заправляємо фреоном R134a або R1234yf</li>
+      </ul>
+    </div>
+
+    <button type="button" class="tile" aria-expanded="false" aria-controls="p2"><img loading="lazy" src="assets/img/flush.webp" width="987" height="1316" alt="Стенд для промивання біля авто з відкритим капотом"><span><b>Пічка й охолодження</b><small>Апаратне промивання</small><strong>від 2200 грн</strong></span></button>
+    <div class="panel" id="p2" hidden>
+      <div><h3>Апаратне промивання пічки та системи охолодження</h3><p class="fact">від 2200 грн, до 4 годин</p><a class="link" href="https://t.me/KosmoAvtoservisBot">Записатися</a></div>
+      <ul>
+        <li>Радіатор пічки промиваємо без зняття з авто</li>
+        <li>Під час промивання міряємо температуру з дефлекторів</li>
+        <li>Оглядаємо патрубки й термостат, за потреби міняємо</li>
+        <li>Систему охолодження промиваємо у 3 етапи: пічка, двигун, радіатор</li>
+        <li>Перевіряємо герметичність і заправляємо антифриз вакуумом</li>
+        <li>Прогріваємо авто до робочої температури й оглядаємо ще раз</li>
+      </ul>
+    </div>
+
+    <button type="button" class="tile" aria-expanded="false" aria-controls="p3"><img loading="lazy" src="assets/img/wynns.webp" width="1066" height="1219" alt="Апарат для обробки системи вентиляції в салоні"><span><b>Салон</b><small>Антибактеріальна обробка</small><strong>4000 грн</strong></span></button>
+    <div class="panel" id="p3" hidden>
+      <div><h3>Антибактеріальна обробка випарника та салону</h3><p class="fact">4000 грн, 5 годин</p><a class="link" href="https://t.me/KosmoAvtoservisBot">Записатися</a></div>
+      <ul>
+        <li>Знімаємо фільтр і вентилятор салону</li>
+        <li>Оглядаємо та промиваємо випарник</li>
+        <li>Обробляємо вентиляцію й салон озоном та антибактеріальною рідиною</li>
+        <li>Провітрюємо</li>
+        <li>Встановлюємо вентилятор і фільтр</li>
+      </ul>
+    </div>
+
+    <button type="button" class="tile" aria-expanded="false" aria-controls="p4"><img loading="lazy" src="assets/img/dash.webp" width="1100" height="825" alt="Салон авто зі знятим торпедо"><span><b>Радіатор пічки</b><small>Заміна зі зняттям торпедо</small><strong>від 3000 грн</strong></span></button>
+    <div class="panel" id="p4" hidden>
+      <div><h3>Заміна радіатора пічки зі зняттям торпедо</h3><p class="fact">від 3000 грн, від 3 годин</p><a class="link" href="https://t.me/KosmoAvtoservisBot">Записатися</a></div>
+    </div>
+
+    <button type="button" class="tile" aria-expanded="false" aria-controls="p5"><img loading="lazy" src="assets/img/flaps.webp" width="1100" height="825" alt="Відремонтовані заслінки обігрівача на столі"><span><b>Заслінки</b><small>Ремонт заслінок обігрівача</small><strong>від 4000 грн</strong></span></button>
+    <div class="panel" id="p5" hidden>
+      <div><h3>Ремонт заслінок обігрівача</h3><p class="fact">від 4000 грн, від 5 годин</p><a class="link" href="https://t.me/KosmoAvtoservisBot">Записатися</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="how-text">
+    <h2>Запис і&nbsp;стан авто в&nbsp;одному боті</h2>
+    <ol class="steps" id="steps">
+      <li><button type="button" data-at="2.2"><i>1</i><span><b>Відкрийте бота</b>Натисніть «Почати»</span></button></li>
+      <li><button type="button" data-at="6"><i>2</i><span><b>Поділіться номером</b>І напишіть номер та марку авто</span></button></li>
+      <li><button type="button" data-at="15"><i>3</i><span><b>Оберіть послугу й час</b>Бот показує лише вільні вікна</span></button></li>
+      <li><button type="button" data-at="25"><i>4</i><span><b>Дивіться, що роблять з авто</b>Етапи робіт і фото приходять у чат</span></button></li>
+      <li><button type="button" data-at="34"><i>5</i><span><b>Отримайте «Готово»</b>І оберіть, коли забрати авто</span></button></li>
+    </ol>
+    <a class="btn" href="https://t.me/KosmoAvtoservisBot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.300-1.700.8l-4.800-3.500-2.300 2.200c-.3.3-.5.5-1 .5l.3-4.900 8.900-8c.4-.3-.1-.5-.6-.2L6.500 13.200 1.800 11.700c-1-.3-1-1 .2-1.500L20.500 3c.9-.3 1.600.2 1.400 1.300z"/></svg>Відкрити бота</a>
+  </div>
+  <div class="video" id="video">
+    <video id="player" playsinline preload="none" poster="assets/video/poster.jpg" width="1080" height="1920" aria-label="Відеоінструкція: як записатися через бота Kosmo">
+      <source src="assets/video/instrukciya.mp4" type="video/mp4">
+    </video>
+    <button type="button" class="play" id="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><span>Дивитися відео, 43 с</span></button>
+  </div>
+</section>
+
+<section class="works" id="works">
+  <div class="works-text">
+    <h2>Наші роботи</h2>
+    <p>Спеціалізуємося на діагностиці, ремонті та обслуговуванні систем кондиціонування й охолодження.</p>
+    <ul>
+      <li>Сертифікований холодоагент і перевірені матеріали</li>
+      <li>Кошторис без прихованих платежів</li>
+      <li>Дотримуємося обіцяних термінів</li>
+    </ul>
+  </div>
+  <figure class="w1"><img loading="lazy" src="assets/img/beetle.webp" width="1100" height="825" alt="Червоний автомобіль на заправці кондиціонера, на номері напис Kosmo"><figcaption>Заправка кондиціонера</figcaption></figure>
+  <figure class="w2"><img loading="lazy" src="assets/img/temp.webp" width="960" height="1280" alt="Термометр біля дефлектора в салоні"><figcaption>Замір температури з дефлекторів</figcaption></figure>
+  <figure class="w3"><img loading="lazy" src="assets/img/tablet.webp" width="987" height="1316" alt="Планшет діагностики на сидінні водія, салон накритий плівкою"><figcaption>Комп’ютерна діагностика</figcaption></figure>
+  <figure class="w4"><img loading="lazy" src="assets/img/bay.webp" width="1100" height="825" alt="Авто в боксі під час промивання системи охолодження"><figcaption>Промивання системи охолодження</figcaption></figure>
+</section>
+
+<section class="route" id="route">
+  <div class="route-text">
+    <h2>Як доїхати</h2>
+    <p class="addr">Дніпро, вул. Космічна, 45А</p>
+    <ol>
+      <li>Заїзд з проспекту Праці</li>
+      <li>Двоповерхова споруда жовтого кольору</li>
+      <li>За нею коричневі ворота</li>
+    </ol>
+    <a class="btn" href="https://maps.app.goo.gl/ajCgcJTUqqXroNC29?g_st=ipc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.200 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7zm0 9.600A2.600 2.600 0 1 1 12 6.400a2.600 2.600 0 0 1 0 5.200z"/></svg>Відкрити в Google Maps</a>
+  </div>
+  <iframe class="map" loading="lazy" title="Kosmo Автосервіс на карті" src="https://maps.google.com/maps?q=48.4094729,35.0382774&amp;z=16&amp;hl=uk&amp;output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+
+</main>
+
+<footer class="foot">
+  <img class="foot-logo" loading="lazy" src="assets/img/logo.webp" width="1000" height="706" alt="Kosmo Автосервіс">
+  <div class="foot-cta">
+    <a class="btn" href="https://t.me/KosmoAvtoservisBot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.300-1.700.8l-4.800-3.500-2.300 2.200c-.3.3-.5.5-1 .5l.3-4.900 8.900-8c.4-.3-.1-.5-.6-.2L6.500 13.200 1.800 11.700c-1-.3-1-1 .2-1.500L20.500 3c.9-.3 1.600.2 1.400 1.300z"/></svg>Записатися в Telegram</a>
+    <p>Немає Telegram? <a href="tel:+380777754545">Подзвоніть</a> або <a href="viber://chat?number=%2B380777754545">напишіть у Viber</a></p>
+  </div>
+  <ul>
+    <li><a href="tel:+380777754545">+38 077 775 45 45</a></li>
+    <li><a href="mailto:kosmoautoservice45@gmail.com">kosmoautoservice45@gmail.com</a></li>
+    <li><a href="https://instagram.com/kosmoservice.dp" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://tiktok.com/@kosmoautoservice" target="_blank" rel="noopener">TikTok</a></li>
+  </ul>
+</footer>
+
+<div class="dock" id="dock">
+  <a class="btn" href="https://t.me/KosmoAvtoservisBot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.300-1.700.8l-4.800-3.500-2.300 2.200c-.3.3-.5.5-1 .5l.3-4.900 8.900-8c.4-.3-.1-.5-.6-.2L6.500 13.200 1.800 11.700c-1-.3-1-1 .2-1.500L20.500 3c.9-.3 1.600.2 1.400 1.300z"/></svg>Записатися</a>
+  <a class="dock-call" href="tel:+380777754545" aria-label="Подзвонити: 077 775 45 45"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.600 10.800a15 15 0 0 0 6.600 6.600l2.200-2.200c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.600 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.300 0 .7-.2 1z"/></svg></a>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
