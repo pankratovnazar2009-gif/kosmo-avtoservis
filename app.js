@@ -29,7 +29,7 @@ function show(i) {
   loadPhoto((i + 1) % photos.length);
   slides.forEach((s, k) => s.classList.toggle("on", k === i));
   photos.forEach((p, k) => p.classList.toggle("on", k === i));
-  nums.forEach((n, k) => { n.classList.toggle("on", k === i); n.setAttribute("aria-pressed", String(k === i)); });
+  nums.forEach((n, k) => { n.classList.toggle("past", k < i); n.style.setProperty("--p", auto ? 0 : 1); n.classList.toggle("on", k === i); n.setAttribute("aria-pressed", String(k === i)); });
   started = performance.now();
   progress.style.transform = `scaleX(${(i + (auto ? 0 : 1)) / slides.length})`;
 }
@@ -48,11 +48,24 @@ document.addEventListener("visibilitychange", () => { started = performance.now(
   if (auto && heroSeen) {
     const p = Math.max(0, now - started) / HOLD;
     if (p >= 1) show((cur + 1) % slides.length);
-    else progress.style.transform = `scaleX(${(cur + p) / slides.length})`;
+    else { progress.style.transform = `scaleX(${(cur + p) / slides.length})`; nums[cur].style.setProperty("--p", p); }
   }
   requestAnimationFrame(tick);
 })(performance.now());
 if (calm) setAuto(false);
+
+// Phone: swipe the first screen left or right to change the service.
+let touch = null;
+const hero = $("#hero");
+hero.addEventListener("touchstart", (e) => { touch = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null; }, { passive: true });
+hero.addEventListener("touchend", (e) => {
+  if (!touch) return;
+  const dx = e.changedTouches[0].clientX - touch.x, dy = e.changedTouches[0].clientY - touch.y;
+  touch = null;
+  if (Math.abs(dx) < 44 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+  cur = (cur + (dx < 0 ? 1 : -1) + slides.length) % slides.length;
+  setAuto(false);
+}, { passive: true });
 
 /* ---------- services: one open panel ---------- */
 const tiles = $$(".tile");
@@ -74,6 +87,8 @@ wide.addEventListener("change", layoutTiles);
 layoutTiles();
 
 /* ---------- video instruction, synced with the steps ---------- */
+const phone = matchMedia("(max-width: 700px)"), strip = $("#steps");
+let step = -1;
 const video = $("#player"), play = $("#play"), steps = $$("#steps button");
 const start = (at) => {
   play.hidden = true;
@@ -85,12 +100,16 @@ const start = (at) => {
 play.addEventListener("click", () => { start(); video.focus(); });
 steps.forEach((b) => b.addEventListener("click", () => {
   start(Number(b.dataset.at));
-  if (!wide.matches) $("#video").scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
+  if (!wide.matches) $("#video").scrollIntoView({ block: phone.matches ? "nearest" : "center", behavior: calm ? "auto" : "smooth" });
 }));
 video.addEventListener("timeupdate", () => {
   const t = video.currentTime + 0.05;
-  const i = t >= 39.5 ? -1 : steps.findLastIndex((b) => t >= Number(b.dataset.at));
+  const i = t >= 39.5 ? -1 : steps.reduce((m, b, k) => (t >= Number(b.dataset.at) ? k : m), -1);
+  if (i === step) return;
+  step = i;
   steps.forEach((b, k) => b.classList.toggle("on", k === i));
+  // Phone: bring the current step card next to the video.
+  if (phone.matches && i >= 0) strip.scrollTo({ left: steps[i].parentElement.offsetLeft - steps[0].parentElement.offsetLeft, behavior: calm ? "auto" : "smooth" });
 });
 
 /* ---------- phone: sticky button once the hero button is gone ---------- */
